@@ -1,12 +1,12 @@
-Ein Repository clonen:
+**Ein Repository clonen:**
 git clone https://github.com/gdkraus/accessible-modal-dialog.git
 
-alles Neue hinzufügen:
+**Alles Neue hinzufügen:**
 git add .
 
-ankündigen:
+**Ankündigen:**
 git commit -m "übertragung1"
 
-übertragen ins Repository:
+**Übertragen ins Repository:**
 git push origin master
 
