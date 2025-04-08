@@ -10,3 +10,6 @@ git commit -m "übertragung1"
 **Übertragen ins Repository:**
 git push origin master
 
+**Änderungen vom Repository holen:**
+git pull
+
